@@ -1,0 +1,6 @@
+id=adrenoboost
+name=Adreno Boost
+version=v4
+versionCode=1
+author=Nitrovenom
+description=Disables power saving features for Adreno GPUs.
