@@ -1,1 +1,5 @@
+debug.sf.hw=1
+debug.egl.hw=1
 debug.egl.force_msaa=true
+debug.graphics.game_default_frame_rate.disabled=true
+ro.hwui.use_vulkan=true
