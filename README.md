@@ -1,2 +1,1 @@
-# GPU_Turbo
-For Adreno GPUs only!
+Disables power saving features for Adreno GPUs by Qualcomm for better performance. Works similar to setting "power management mode" in Nvidia graphics cards to "prefer maximum performance". This increases power consumption and heat production.
